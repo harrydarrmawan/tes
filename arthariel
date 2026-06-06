@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>CV Arthariel Berkat Gemilang</title>
+
+    <meta name="description" content="Jasa Pengurusan Visa, KITAS, PT PMA, dan Legalitas Usaha di Indonesia">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        :root{
+            --navy:#002060;
+            --gold:#D4A73A;
+        }
+
+        body{
+            font-family:'Poppins',sans-serif;
+        }
+
+        .navbar{
+            box-shadow:0 2px 15px rgba(0,0,0,.08);
+            background:#fff;
+        }
+
+        .navbar-brand img{
+            height:55px;
+        }
+
+        .hero{
+            min-height:100vh;
+            background:
+            linear-gradient(
+            rgba(0,32,96,.85),
+            rgba(0,32,96,.85)
+            ),
+            url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=2000');
+            background-size:cover;
+            background-position:center;
+            color:white;
+            display:flex;
+            align-items:center;
+        }
+
+        .hero h1{
+            font-size:3.5rem;
+            font-weight:700;
+        }
+
+        .btn-gold{
+            background:var(--gold);
+            color:white;
+            border:none;
+        }
+
+        .btn-gold:hover{
+            background:#bf9331;
+            color:white;
+        }
+
+        .section-title{
+            color:var(--navy);
+            font-weight:700;
+            margin-bottom:15px;
+        }
+
+        .service-card{
+            border:none;
+            transition:.3s;
+            height:100%;
+            box-shadow:0 5px 20px rgba(0,0,0,.08);
+        }
+
+        .service-card:hover{
+            transform:translateY(-8px);
+        }
+
+        .icon-box{
+            width:70px;
+            height:70px;
+            border-radius:50%;
+            background:rgba(212,167,58,.15);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+            font-size:28px;
+            margin-bottom:20px;
+        }
+
+        .why{
+            background:#f8f9fa;
+        }
+
+        .why-box{
+            background:white;
+            padding:30px;
+            border-radius:15px;
+            box-shadow:0 5px 20px rgba(0,0,0,.08);
+            height:100%;
+        }
+
+        .contact-section{
+            background:var(--navy);
+            color:white;
+        }
+
+        .footer{
+            background:#00143d;
+            color:white;
+        }
+
+        .floating-wa{
+            position:fixed;
+            bottom:20px;
+            right:20px;
+            width:65px;
+            height:65px;
+            background:#25D366;
+            border-radius:50%;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-decoration:none;
+            color:white;
+            font-size:28px;
+            z-index:999;
+        }
+
+        @media(max-width:768px){
+
+            .hero{
+                text-align:center;
+            }
+
+            .hero h1{
+                font-size:2.2rem;
+            }
+
+        }
+
+    </style>
+
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top">
+    <div class="container">
+
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+            <img src="logo.png" alt="Logo">
+            <span class="fw-bold text-dark">
+                Arthariel Berkat Gemilang
+            </span>
+        </a>
+
+        <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#beranda">Beranda</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#tentang">Tentang</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#layanan">Layanan</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#kontak">Kontak</a>
+                </li>
+
+            </ul>
+
+        </div>
+
+    </div>
+</nav>
+
+<section id="beranda" class="hero">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-lg-8">
+
+                <h1>
+                    Solusi Profesional untuk Visa, KITAS dan Legalitas Usaha
+                </h1>
+
+                <p class="lead mt-4 mb-4">
+
+                    CV Arthariel Berkat Gemilang membantu individu maupun perusahaan dalam pengurusan dokumen keimigrasian, pendirian perusahaan, serta legalitas usaha dengan proses yang profesional, cepat, dan terpercaya.
+
+                </p>
+
+                <a href="https://wa.me/6285777896773" class="btn btn-gold btn-lg me-2">
+                    Konsultasi Sekarang
+                </a>
+
+                <a href="#layanan" class="btn btn-outline-light btn-lg">
+                    Lihat Layanan
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="tentang" class="py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Tentang Kami
+            </h2>
+
+            <p class="text-muted">
+
+                Mitra terpercaya untuk kebutuhan keimigrasian dan legalitas bisnis di Indonesia.
+
+            </p>
+
+        </div>
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <img src="logo.png" class="img-fluid">
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <p>
+
+                    CV Arthariel Berkat Gemilang merupakan perusahaan yang bergerak di bidang jasa konsultasi dan pengurusan dokumen keimigrasian serta legalitas usaha di Indonesia.
+
+                </p>
+
+                <p>
+
+                    Kami berkomitmen memberikan pelayanan yang profesional, transparan, dan berorientasi pada kepuasan klien.
+
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="layanan" class="py-5 bg-light">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Layanan Kami
+            </h2>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card service-card p-4">
+
+                    <div class="icon-box">🌍</div>
+
+                    <h5>Pengurusan Visa</h5>
+
+                    <ul>
+                        <li>Visa Kunjungan</li>
+                        <li>Visa Bisnis</li>
+                        <li>Visa Investor</li>
+                        <li>Perpanjangan Visa</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card service-card p-4">
+
+                    <div class="icon-box">📄</div>
+
+                    <h5>Pengurusan KITAS</h5>
+
+                    <ul>
+                        <li>KITAS Kerja</li>
+                        <li>KITAS Investor</li>
+                        <li>KITAS Keluarga</li>
+                        <li>EPO & ERP</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card service-card p-4">
+
+                    <div class="icon-box">🏢</div>
+
+                    <h5>PT PMA & Legalitas</h5>
+
+                    <ul>
+                        <li>Pendirian PT PMA</li>
+                        <li>PT Lokal</li>
+                        <li>NIB & OSS</li>
+                        <li>Perubahan Data</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <div class="col-md-6 col-lg-3">
+
+                <div class="card service-card p-4">
+
+                    <div class="icon-box">⚖️</div>
+
+                    <h5>Konsultasi Bisnis</h5>
+
+                    <ul>
+                        <li>Konsultasi Legalitas</li>
+                        <li>Perizinan Usaha</li>
+                        <li>Compliance</li>
+                        <li>Pendampingan</li>
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="why py-5">
+
+    <div class="container">
+
+        <div class="text-center mb-5">
+
+            <h2 class="section-title">
+                Mengapa Memilih Kami
+            </h2>
+
+        </div>
+
+        <div class="row g-4">
+
+            <div class="col-md-3">
+                <div class="why-box">
+                    <h5>Profesional</h5>
+                    <p>Tim berpengalaman dan kompeten.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="why-box">
+                    <h5>Cepat</h5>
+                    <p>Proses efisien dan tepat waktu.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="why-box">
+                    <h5>Transparan</h5>
+                    <p>Informasi biaya dan proses yang jelas.</p>
+                </div>
+            </div>
+
+            <div class="col-md-3">
+                <div class="why-box">
+                    <h5>Terpercaya</h5>
+                    <p>Fokus pada kepuasan klien.</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section id="kontak" class="contact-section py-5">
+
+    <div class="container text-center">
+
+        <h2 class="mb-4">Hubungi Kami</h2>
+
+        <p class="fs-5">
+            WhatsApp: +62 857-7789-6773
+        </p>
+
+        <p class="fs-5">
+            Email: cv.arthariel@gmail.com
+        </p>
+
+        <a href="https://wa.me/6285777896773"
+           class="btn btn-gold btn-lg mt-3">
+
+            Hubungi via WhatsApp
+
+        </a>
+
+    </div>
+
+</section>
+
+<footer class="footer py-4 text-center">
+
+    <div class="container">
+
+        © 2026 CV Arthariel Berkat Gemilang. All Rights Reserved.
+
+    </div>
+
+</footer>
+
+<a href="https://wa.me/6285777896773" class="floating-wa">
+    ☎
+</a>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
